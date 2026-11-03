@@ -1,6 +1,4 @@
--- ============================================
--- INVENTORY PLUS V2
--- ============================================
+
 
 while not game:IsLoaded() do task.wait() end
 if getgenv().InventoryPlus == "V2" then 
